@@ -1,0 +1,9 @@
+flask
+gTTS
+google-generative-ai
+transformers
+torch
+pillow
+opencv-python
+moviepy
+requests
